@@ -1,15 +1,302 @@
-<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>電子代工 DM｜現場與品保核對表</title>
+<!doctype html>
+<html lang="zh-Hant-TW">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>電子代工 DM｜現場與品保核對表</title>
 <style>*{box-sizing:border-box}body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#17344d;background:#edf3f8;margin:0;line-height:1.55}main{max-width:1170px;margin:auto;background:#fff;padding:clamp(1rem,3vw,2.3rem);border-top:7px solid #17344d}h1{font-size:clamp(1.65rem,4vw,2.3rem);line-height:1.2;margin:.4rem 0}header p{margin:.3rem 0 1rem}.mark{color:#27658a;font-weight:800;font-size:.875rem}.summary{padding:.75rem 1rem;background:#eaf3fa;border-left:4px solid #27658a}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:780px;margin-top:1rem}tr:nth-child(even){background:#f5f8fb}th,td{text-align:left;padding:.6rem .7rem;vertical-align:top;border-bottom:1px solid #d4e0e9}th{background:#17344d;color:white}td:first-child{width:65px}td:nth-child(2){width:23%}td:nth-child(4){width:31%}td small{display:block;color:#466173;margin-top:.2rem}select,textarea,button{font:inherit}select,textarea{width:100%;border:1px solid #9fb6c9;padding:.32rem .45rem;background:white;color:#17344d;border-radius:4px}textarea{margin-top:.35rem;resize:vertical}button{background:#235e8c;color:white;border:0;border-radius:4px;padding:.5rem .9rem;cursor:pointer;font-weight:750;margin-right:.5rem}a{color:#235e8c}h2{margin:1.4rem 0 .2rem;padding:0}footer{font-size:.9rem;color:#415c70}@media print{main{padding:0}.do,button{display:none}tr{break-inside:avoid}table{min-width:0}body{background:white}}</style>
-<main><header><span class="mark">BRIGHT SPACE · 內部用，請勿對外轉發</span><h1>品質、認證及檢測資料</h1><p>電子產業專用 DM｜建議由品保彙整，製程、工程、採購與業務依分工回覆。</p></header>
-<p class="summary"><strong>初始狀態全部為「待確認」。</strong> 待確認不等於沒有能力。只有取得可用證據並核准對外的項目，才可進客戶文宣。「可委外」須確認實驗室、設備、可執行方法及報告，不等於廠內能力。</p>
+<main>
+    <header><span class="mark">BRIGHT SPACE · 內部用，請勿對外轉發</span>
+        <h1>品質、認證及檢測資料與照片授權核對表</h1>
+        <p>電子產業專用 DM｜建議由品保彙整，製程、工程、採購與業務依分工回覆。</p>
+    </header>
+    <p class="summary"><strong>初始狀態全部為「待確認」。</strong> 待確認不等於沒有能力。只有取得可用證據並核准對外的項目，才可進客戶文宣。「可委外」須確認實驗室、設備、可執行方法及報告，不等於廠內能力。</p>
+    <div class="scroll">
+        <table>
+            <thead>
+                <tr>
+                    <th>類別</th>
+                    <th>核對項目／建議窗口</th>
+                    <th>需確認的證據與範圍</th>
+                    <th>狀態與回覆</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>ISO 品質管理認證</strong><small>品保</small></td>
+                    <td>有效證書、發證機構、證書號、公司與廠址、認證範圍、有效期、標章使用規範。</td>
+                    <td><select aria-label="ISO 品質管理認證狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="ISO 品質管理認證證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>SGS 第三方檢測報告</strong><small>品保／供應商</small></td>
+                    <td>完整報告、樣品型號與批次、日期、方法及結果；確認可引用的範圍。</td>
+                    <td><select aria-label="SGS 第三方檢測報告狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="SGS 第三方檢測報告證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>RoHS</strong><small>品保／採購</small></td>
+                    <td>適用料號與均質材料、法規版本與豁免、供應商聲明或檢測報告。</td>
+                    <td><select aria-label="RoHS狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="RoHS證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>REACH</strong><small>品保／採購</small></td>
+                    <td>適用料號、SVHC 清單版本／日期、供應商聲明及證據。</td>
+                    <td><select aria-label="REACH狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="REACH證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>無鹵</strong><small>品保／採購</small></td>
+                    <td>客戶規範或適用標準、材料範圍、供應商聲明或報告。</td>
+                    <td><select aria-label="無鹵狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="無鹵證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>文件</td>
+                    <td><strong>UL GREENGUARD Gold 油墨</strong><small>製程／採購</small></td>
+                    <td>實際油墨品牌與型號、有效 UL 登錄、Gold 等級與適用範圍、標章授權；勿當成品或公司認證。</td>
+                    <td><select aria-label="UL GREENGUARD Gold 油墨狀態">
+                            <option>待確認</option>
+                            <option>已取得（待核對範圍）</option>
+                            <option>已核對，可對外引用</option>
+                            <option>不可對外／已失效</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="UL GREENGUARD Gold 油墨證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>百格附著力</strong><small>品保／製程</small></td>
+                    <td>確認基材、方法或標準、切格與膠帶條件、判定級別及紀錄。</td>
+                    <td><select aria-label="百格附著力狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="百格附著力證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>RCA 耐磨</strong><small>品保</small></td>
+                    <td>確認設備、耗材、負載、循環數及合格判定。</td>
+                    <td><select aria-label="RCA 耐磨狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="RCA 耐磨證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>耐酒精／耐溶劑</strong><small>品保</small></td>
+                    <td>確認試劑、濃度、擦拭方式、循環數及可接受變化。</td>
+                    <td><select aria-label="耐酒精／耐溶劑狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="耐酒精／耐溶劑證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>耐刮／鉛筆硬度</strong><small>品保</small></td>
+                    <td>分別確認方法、設備、負載、硬度或判定條件；不同測法不混列。</td>
+                    <td><select aria-label="耐刮／鉛筆硬度狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="耐刮／鉛筆硬度證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>高溫高濕</strong><small>品保</small></td>
+                    <td>確認試驗設備、溫濕條件、持續時間、樣品型態及判定。</td>
+                    <td><select aria-label="高溫高濕狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="高溫高濕證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>冷熱循環</strong><small>品保</small></td>
+                    <td>確認設備、溫度範圍、停留時間、轉換與循環數。</td>
+                    <td><select aria-label="冷熱循環狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="冷熱循環證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>鹽霧</strong><small>品保</small></td>
+                    <td>確認委託方法或設備、暴露時間、樣品範圍及合格判定。</td>
+                    <td><select aria-label="鹽霧狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="鹽霧證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>色差</strong><small>品保／製程</small></td>
+                    <td>確認儀器、光源、色差公式、標準色樣、容許值及量測紀錄。</td>
+                    <td><select aria-label="色差狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="色差證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>印刷精度／對位</strong><small>品保／製程</small></td>
+                    <td>確認量測工具、定位基準、允差、抽樣方式與紀錄。</td>
+                    <td><select aria-label="印刷精度／對位狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="印刷精度／對位證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>檢測</td>
+                    <td><strong>客戶指定測試</strong><small>業務／RD／品保</small></td>
+                    <td>記錄客戶規範、適用料號、判定條件、要求交期及報告格式。</td>
+                    <td><select aria-label="客戶指定測試狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="客戶指定測試證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>現場</td>
+                    <td><strong>電漿與其他前處理</strong><small>製程主管</small></td>
+                    <td>確認設備、適用基材、現場或委外承作、紀錄方式及可公開照片。</td>
+                    <td><select aria-label="電漿與其他前處理狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="電漿與其他前處理證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>現場</td>
+                    <td><strong>CNC 與專用治具</strong><small>工程主管</small></td>
+                    <td>分開確認 CNC 與治具設計／製作方式、設備、定位用途及可以對外展示的案例。</td>
+                    <td><select aria-label="CNC 與專用治具狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="CNC 與專用治具證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>現場</td>
+                    <td><strong>組裝、品檢與包裝</strong><small>製造／品保</small></td>
+                    <td>確認抽樣、外觀及尺寸檢驗、包裝規格、出貨檢查與紀錄。</td>
+                    <td><select aria-label="組裝、品檢與包裝狀態">
+                            <option>待確認</option>
+                            <option>已具備（廠內）</option>
+                            <option>可委外（已確認）</option>
+                            <option>尚未建立</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="組裝、品檢與包裝證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>照片</td>
+                    <td><strong>加工件與細節</strong><small>業務／製程</small></td>
+                    <td>需產品名稱、部位、實際工法、原始照片、客戶品牌使用許可；未公開型號不得露出。</td>
+                    <td><select aria-label="加工件與細節狀態">
+                            <option>待確認</option>
+                            <option>已取得，待核准</option>
+                            <option>可對外使用</option>
+                            <option>不可公開</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="加工件與細節證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+                <tr>
+                    <td>照片</td>
+                    <td><strong>設備、治具與品保測試</strong><small>製程／品保</small></td>
+                    <td>需設備名稱、測試項目與照片權利；移除客戶標籤、工單、序號及規格資料。</td>
+                    <td><select aria-label="設備、治具與品保測試狀態">
+                            <option>待確認</option>
+                            <option>已取得，待核准</option>
+                            <option>可對外使用</option>
+                            <option>不可公開</option>
+                            <option>不適用</option>
+                        </select><textarea rows="2" aria-label="設備、治具與品保測試證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="do"><button id="save" type="button">下載回覆 CSV</button>填寫後請下載回覆留存；關閉網頁可能清除目前輸入。</p>
+    <h2>對外放行</h2>
+    <p>核對證書或報告的公司／產品／料號、日期及使用範圍；涉及客戶品牌、圖稿或未公開產品，取得可追溯的授權後才上稿。若沒有允許對外的實拍，保留「產品示意圖」標記。</p>
+    <footer><a href="https://www.bs-ic.com.tw/quality">晟宇官網品質流程</a>可佐證有進料、製程及出貨檢驗規範；不等同於特定測試已建立，也不驗證現行證書。<a href="https://www.ul.com/software/spot-product-database">UL SPOT</a>可按油墨實際品項查登錄。</footer>
+    <script>
+    document.querySelector('#save').addEventListener('click', () => {
+        const rows = [
+            ['類別', '核對項目', '建議窗口', '狀態', '證據與回覆']
+        ];
+        document.querySelectorAll('tbody tr').forEach(r => { const t = r.querySelectorAll('td');
+            rows.push([t[0].textContent, t[1].querySelector('strong').textContent, t[1].querySelector('small').textContent, r.querySelector('select').value, r.querySelector('textarea').value]); });
+        const cell = v => { v = String(v); if (/^[=+@\-\t\r]/.test(v)) v = "'" + v; return '"' + v.replaceAll('"', '""') + '"'; };
+        const file = new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+        const url = URL.createObjectURL(file);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '晟宇電子代工-現場品保回覆.csv';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    </script>
+</main>
 
-<div class="scroll"><table><thead><tr><th>類別</th><th>核對項目／建議窗口</th><th>需確認的證據與範圍</th><th>狀態與回覆</th></tr></thead><tbody><tr><td>文件</td><td><strong>ISO 品質管理認證</strong><small>品保</small></td><td>有效證書、發證機構、證書號、公司與廠址、認證範圍、有效期、標章使用規範。</td><td><select aria-label="ISO 品質管理認證狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="ISO 品質管理認證證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>文件</td><td><strong>SGS 第三方檢測報告</strong><small>品保／供應商</small></td><td>完整報告、樣品型號與批次、日期、方法及結果；確認可引用的範圍。</td><td><select aria-label="SGS 第三方檢測報告狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="SGS 第三方檢測報告證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>文件</td><td><strong>RoHS</strong><small>品保／採購</small></td><td>適用料號與均質材料、法規版本與豁免、供應商聲明或檢測報告。</td><td><select aria-label="RoHS狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="RoHS證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>文件</td><td><strong>REACH</strong><small>品保／採購</small></td><td>適用料號、SVHC 清單版本／日期、供應商聲明及證據。</td><td><select aria-label="REACH狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="REACH證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>文件</td><td><strong>無鹵</strong><small>品保／採購</small></td><td>客戶規範或適用標準、材料範圍、供應商聲明或報告。</td><td><select aria-label="無鹵狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="無鹵證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>文件</td><td><strong>UL GREENGUARD Gold 油墨</strong><small>製程／採購</small></td><td>實際油墨品牌與型號、有效 UL 登錄、Gold 等級與適用範圍、標章授權；勿當成品或公司認證。</td><td><select aria-label="UL GREENGUARD Gold 油墨狀態"><option>待確認</option><option>已取得（待核對範圍）</option><option>已核對，可對外引用</option><option>不可對外／已失效</option><option>不適用</option></select><textarea rows="2" aria-label="UL GREENGUARD Gold 油墨證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>百格附著力</strong><small>品保／製程</small></td><td>確認基材、方法或標準、切格與膠帶條件、判定級別及紀錄。</td><td><select aria-label="百格附著力狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="百格附著力證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>RCA 耐磨</strong><small>品保</small></td><td>確認設備、耗材、負載、循環數及合格判定。</td><td><select aria-label="RCA 耐磨狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="RCA 耐磨證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>耐酒精／耐溶劑</strong><small>品保</small></td><td>確認試劑、濃度、擦拭方式、循環數及可接受變化。</td><td><select aria-label="耐酒精／耐溶劑狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="耐酒精／耐溶劑證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>耐刮／鉛筆硬度</strong><small>品保</small></td><td>分別確認方法、設備、負載、硬度或判定條件；不同測法不混列。</td><td><select aria-label="耐刮／鉛筆硬度狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="耐刮／鉛筆硬度證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>高溫高濕</strong><small>品保</small></td><td>確認試驗設備、溫濕條件、持續時間、樣品型態及判定。</td><td><select aria-label="高溫高濕狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="高溫高濕證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>冷熱循環</strong><small>品保</small></td><td>確認設備、溫度範圍、停留時間、轉換與循環數。</td><td><select aria-label="冷熱循環狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="冷熱循環證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>鹽霧</strong><small>品保</small></td><td>確認委託方法或設備、暴露時間、樣品範圍及合格判定。</td><td><select aria-label="鹽霧狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="鹽霧證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>色差</strong><small>品保／製程</small></td><td>確認儀器、光源、色差公式、標準色樣、容許值及量測紀錄。</td><td><select aria-label="色差狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="色差證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>印刷精度／對位</strong><small>品保／製程</small></td><td>確認量測工具、定位基準、允差、抽樣方式與紀錄。</td><td><select aria-label="印刷精度／對位狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="印刷精度／對位證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>檢測</td><td><strong>客戶指定測試</strong><small>業務／RD／品保</small></td><td>記錄客戶規範、適用料號、判定條件、要求交期及報告格式。</td><td><select aria-label="客戶指定測試狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="客戶指定測試證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>現場</td><td><strong>電漿與其他前處理</strong><small>製程主管</small></td><td>確認設備、適用基材、現場或委外承作、紀錄方式及可公開照片。</td><td><select aria-label="電漿與其他前處理狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="電漿與其他前處理證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>現場</td><td><strong>CNC 與專用治具</strong><small>工程主管</small></td><td>分開確認 CNC 與治具設計／製作方式、設備、定位用途及可以對外展示的案例。</td><td><select aria-label="CNC 與專用治具狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="CNC 與專用治具證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>現場</td><td><strong>組裝、品檢與包裝</strong><small>製造／品保</small></td><td>確認抽樣、外觀及尺寸檢驗、包裝規格、出貨檢查與紀錄。</td><td><select aria-label="組裝、品檢與包裝狀態"><option>待確認</option><option>已具備（廠內）</option><option>可委外（已確認）</option><option>尚未建立</option><option>不適用</option></select><textarea rows="2" aria-label="組裝、品檢與包裝證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>照片</td><td><strong>加工件與細節</strong><small>業務／製程</small></td><td>需產品名稱、部位、實際工法、原始照片、客戶品牌使用許可；未公開型號不得露出。</td><td><select aria-label="加工件與細節狀態"><option>待確認</option><option>已取得，待核准</option><option>可對外使用</option><option>不可公開</option><option>不適用</option></select><textarea rows="2" aria-label="加工件與細節證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr><tr><td>照片</td><td><strong>設備、治具與品保測試</strong><small>製程／品保</small></td><td>需設備名稱、測試項目與照片權利；移除客戶標籤、工單、序號及規格資料。</td><td><select aria-label="設備、治具與品保測試狀態"><option>待確認</option><option>已取得，待核准</option><option>可對外使用</option><option>不可公開</option><option>不適用</option></select><textarea rows="2" aria-label="設備、治具與品保測試證據與回覆" placeholder="設備／實驗室、報告編號或檔案、確認人與日期"></textarea></td></tr></tbody></table></div>
-<p class="do"><button id="save" type="button">下載回覆 CSV</button>填寫後請下載回覆留存；關閉網頁可能清除目前輸入。</p>
-<h2>對外放行</h2><p>核對證書或報告的公司／產品／料號、日期及使用範圍；涉及客戶品牌、圖稿或未公開產品，取得可追溯的授權後才上稿。若沒有允許對外的實拍，保留「產品示意圖」標記。</p>
-<footer><a href="https://www.bs-ic.com.tw/quality">晟宇官網品質流程</a>可佐證有進料、製程及出貨檢驗規範；不等同於特定測試已建立，也不驗證現行證書。<a href="https://www.ul.com/software/spot-product-database">UL SPOT</a>可按油墨實際品項查登錄。</footer>
-<script>
-document.querySelector('#save').addEventListener('click',()=>{const rows=[['類別','核對項目','建議窗口','狀態','證據與回覆']];
-document.querySelectorAll('tbody tr').forEach(r=>{const t=r.querySelectorAll('td');rows.push([t[0].textContent,t[1].querySelector('strong').textContent,t[1].querySelector('small').textContent,r.querySelector('select').value,r.querySelector('textarea').value]);});
-const cell=v=>{v=String(v);if(/^[=+@\-\t\r]/.test(v))v="'"+v;return '"'+v.replaceAll('"','""')+'"';};
-const file=new Blob(['\ufeff'+rows.map(r=>r.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(file);const a=document.createElement('a');a.href=url;a.download='晟宇電子代工-現場品保回覆.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
-</script></main></html>
+</html>
